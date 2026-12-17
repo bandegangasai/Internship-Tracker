@@ -1,3 +1,7 @@
-.env.example
-package-lock.json
-package.json
+node_modules/
+.env
+.env.local
+dist/
+build/
+*.log
+.DS_Store

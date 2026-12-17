@@ -1,32 +1,34 @@
-# 📌 Internship Tracker
+# Internship Tracker
 
-A simple and efficient web application to track and manage internship applications in one place. This tool helps students stay organized by keeping track of applications, deadlines, and statuses.
+> Keeps students' internship applications and their statuses in one place.
 
----
+## Features
+- Add, edit and delete applications
+- Track company, role and status
+- Search and filter applications
 
-## 🚀 Features
+## Tech Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: Node.js, Express
+- Database: MongoDB (Mongoose)
 
-- 📋 Add, edit, and delete internship applications  
-- 🏢 Track company name and job role  
-- 📅 Manage deadlines  
-- 🔍 Search and filter applications  
-- 📊 View application progress  
-- 🔄 Update status (Applied, Interview, Rejected, Selected)  
-- 💾 Store data persistently  
+## Getting Started
+Prerequisites: Node.js 18 or newer, npm, MongoDB
 
----
+```bash
+git clone https://github.com/bandegangasai/Internship-Tracker.git
+cd Internship-Tracker/internship-tracker
+npm install
+cp .env.example .env
+npm run dev
+```
+Then open http://localhost:5000
 
-## 🛠️ Tech Stack
+## Environment Variables
+```
+PORT=5000
+MONGODB_URI=mongodb://127.0.0.1:27017/internship-tracker
+```
 
-**Frontend:**  
-- HTML, CSS, JavaScript  
-
-**Backend:**  
-- Node.js / Express 
-
-**Database:**  
-- MongoDB / MySQL 
-
----
-
-## 📂 Project Structure
+## Author
+**Bande Gangasai** - [GitHub](https://github.com/bandegangasai)
